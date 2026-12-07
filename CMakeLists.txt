@@ -48,7 +48,9 @@ include(${PICO_SDK_PATH}/pico_sdk_init.cmake)
 # This imports the library configuration for FreeRTOS
 include(${FREERTOS_PATH}/portable/ThirdParty/GCC/RP2040/FreeRTOS_Kernel_import.cmake)
 
-include(${PICO_EXTRAS_PATH}/external/pico_extras_import.cmake)
+# include(${PICO_EXTRAS_PATH}/pico_sdk_import.cmake)
+# include(${PICO_EXTRAS_PATH}/external/pico_extras_import.cmake)
+add_subdirectory(lib/pico-extras)
 
 # This defines your project name, you can name it anything you want.
 project(myproject C CXX ASM)
