@@ -1,3 +1,7 @@
+No PICO LED Blink
+	1.53ma: ON
+	0mA: OFF
+
 Main Loop LED Blink
 	30.8mA: ON
 	28.7mA: OFF
@@ -21,3 +25,10 @@ GPIO_INT LED Blink 500KHz
 
 GPIO_INT LED Blink 1MHz
 	48.9mA ON | OFF
+
+Sleep (Alarm)
+	28.9mA Alarm
+	1.96mA Sleep
+
+Sleep (Dormant)
+	
