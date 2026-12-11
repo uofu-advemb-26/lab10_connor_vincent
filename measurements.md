@@ -31,4 +31,5 @@ Sleep (Alarm)
 	1.96mA Sleep
 
 Sleep (Dormant)
-	
+	17.68mA Awake
+	0.583mA Dormant
